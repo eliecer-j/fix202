@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrige los errores del reporte de la Resolución 4505 y 202 de 2021 | Fix202</title>
+<meta name="description" content="Programa para Windows que detecta y corrige automáticamente los errores del archivo plano de protección específica y detección temprana (Resolución 4505 de 2012, modificada por la 202 de 2021) antes de reportarlo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<!-- Para producción, compila Tailwind con su CLI en lugar del CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Inter','-apple-system','BlinkMacSystemFont','"Segoe UI"','system-ui','sans-serif'], mono: ['ui-monospace','"SF Mono"','SFMono-Regular','Menlo','monospace'] },
+  colors: { ink:'#12263A', paper:'#F4F7F9', rule:'#D3DDE5', bad:'#B3261E', good:'#0B7A5A', wa:'#1FA855' }
+}}}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #12263A; outline-offset: 3px; }
+  summary { cursor: pointer; }
+</style>
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+
+<!--
+  ANTES DE PUBLICAR, reemplaza:
+  Fix202  -> el nombre de tu programa
+  573116914869     -> tu número de WhatsApp con indicativo de país, sin + ni espacios
+  USUARIO/REPO     -> tu usuario y repositorio de GitHub (para el enlace de descarga)
+  $000.000         -> tus precios reales
+  CORREO@DOMINIO   -> tu correo de contacto
+-->
+
+<header class="border-b border-rule bg-white">
+  <div class="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
+    <a href="#" class="text-lg font-extrabold tracking-tight">Fix202</a>
+    <nav class="hidden gap-6 text-sm font-medium sm:flex" aria-label="Principal">
+      <a href="#como-funciona" class="hover:underline">Cómo funciona</a>
+      <a href="#precios" class="hover:underline">Precios</a>
+      <a href="#seguridad" class="hover:underline">Seguridad</a>
+      <a href="#preguntas" class="hover:underline">Preguntas</a>
+    </nav>
+    <a href="https://wa.me/573116914869?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Fix202" class="rounded-md bg-wa px-4 py-2 text-sm font-bold text-white hover:brightness-95">Escribir por WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <!-- Hero: el archivo antes y después -->
+  <section class="mx-auto max-w-5xl px-5 py-14 sm:py-20">
+    <h1 class="max-w-3xl text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">Que el Ministerio no te rechace el archivo por un error de formato.</h1>
+    <p class="mt-5 max-w-2xl text-lg leading-relaxed text-ink/80">Programa para Windows que revisa el archivo plano de protección específica y detección temprana (Resolución 4505 de 2012, modificada por la 202 de 2021), corrige los errores y te entrega el archivo listo para reportar.</p>
+
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="https://wa.me/573116914869?text=Hola%2C%20quiero%20una%20prueba%20gratis%20de%20Fix202" class="rounded-md bg-wa px-6 py-3 font-bold text-white hover:brightness-95">Pedir prueba gratis por WhatsApp</a>
+      <a href="https://github.com/USUARIO/REPO/releases/latest" class="rounded-md border-2 border-ink px-6 py-3 font-bold hover:bg-ink hover:text-white">Descargar instalador</a>
+    </div>
+    <p class="mt-3 text-sm text-ink/70">El instalador es público. Para usarlo necesitas una licencia o una clave de prueba.</p>
+
+    <figure class="mt-12 overflow-hidden rounded-lg border border-rule bg-white">
+      <div class="grid sm:grid-cols-2">
+        <div class="border-b border-rule p-5 sm:border-b-0 sm:border-r">
+          <p class="text-sm font-bold text-bad">Antes: el archivo se rechaza</p>
+          <pre class="mt-3 overflow-x-auto font-mono text-sm leading-7"><code>1|CC|<mark class="bg-bad/15 px-1 text-bad">1.234.567</mark>|<mark class="bg-bad/15 px-1 text-bad">15/03/2021</mark>|F
+1|CC|7654321|<mark class="bg-bad/15 px-1 text-bad">2021-3-9</mark>|M
+1|<mark class="bg-bad/15 px-1 text-bad">cc</mark>|1122334|2021-03-22|F</code></pre>
+        </div>
+        <div class="p-5">
+          <p class="text-sm font-bold text-good">Después: listo para reportar</p>
+          <pre class="mt-3 overflow-x-auto font-mono text-sm leading-7"><code>1|CC|<mark class="bg-good/15 px-1 text-good">1234567</mark>|<mark class="bg-good/15 px-1 text-good">2021-03-15</mark>|F
+1|CC|7654321|<mark class="bg-good/15 px-1 text-good">2021-03-09</mark>|M
+1|<mark class="bg-good/15 px-1 text-good">CC</mark>|1122334|2021-03-22|F</code></pre>
+        </div>
+      </div>
+      <figcaption class="border-t border-rule bg-paper px-5 py-3 text-sm text-ink/70">Ejemplo ilustrativo con datos inventados. Los campos reales dependen del anexo técnico.</figcaption>
+    </figure>
+  </section>
+
+  <!-- Cómo funciona: sí es una secuencia -->
+  <section id="como-funciona" class="border-y border-rule bg-white">
+    <div class="mx-auto max-w-5xl px-5 py-14">
+      <h2 class="text-3xl font-extrabold tracking-tight">Cómo funciona</h2>
+      <ol class="mt-8 grid gap-8 sm:grid-cols-3">
+        <li>
+          <p class="text-4xl font-extrabold text-ink/25">1</p>
+          <h3 class="mt-2 text-lg font-bold">Carga tu archivo</h3>
+          <p class="mt-1 leading-relaxed text-ink/80">Abre el programa y selecciona el archivo plano que generó tu sistema.</p>
+        </li>
+        <li>
+          <p class="text-4xl font-extrabold text-ink/25">2</p>
+          <h3 class="mt-2 text-lg font-bold">Revisa los errores</h3>
+          <p class="mt-1 leading-relaxed text-ink/80">Ves cada error con su línea y el campo afectado, y qué corrección se aplicó.</p>
+        </li>
+        <li>
+          <p class="text-4xl font-extrabold text-ink/25">3</p>
+          <h3 class="mt-2 text-lg font-bold">Guarda el archivo corregido</h3>
+          <p class="mt-1 leading-relaxed text-ink/80">Exportas el archivo limpio y lo reportas en la plataforma del Ministerio.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Precios -->
+  <section id="precios" class="mx-auto max-w-5xl px-5 py-14">
+    <h2 class="text-3xl font-extrabold tracking-tight">Precios</h2>
+    <p class="mt-2 max-w-2xl text-ink/80">Elige entre pagar una sola vez o renovar cada año. Para instituciones entregamos cotización y factura.</p>
+    <div class="mt-8 grid gap-5 sm:grid-cols-2">
+      <div class="rounded-lg border border-rule bg-white p-6">
+        <h3 class="text-xl font-bold">Anual</h3>
+        <p class="mt-3 text-3xl font-extrabold">$450.000 <span class="text-base font-medium text-ink/70">COP / año</span></p>
+        <ul class="mt-4 space-y-2 text-ink/80">
+          <li>Detección y corrección de errores</li>
+          <li>Actualizaciones por cambios de norma incluidas</li>
+          <li>Soporte por WhatsApp</li>
+        </ul>
+        <a href="https://wa.me/573116914869?text=Hola%2C%20quiero%20la%20licencia%20anual%20de%20Fix202" class="mt-6 inline-block rounded-md bg-wa px-5 py-2.5 font-bold text-white hover:brightness-95">Pedir licencia anual</a>
+      </div>
+      <div class="rounded-lg border-2 border-ink bg-white p-6">
+        <h3 class="text-xl font-bold">Permanente</h3>
+        <p class="mt-3 text-3xl font-extrabold">$2.000.000 <span class="text-base font-medium text-ink/70">COP, pago único</span></p>
+        <ul class="mt-4 space-y-2 text-ink/80">
+          <li>Sin vencimiento para la versión actual</li>
+          <li>Soporte por WhatsApp</li>
+          <li>Actualizaciones por cambio de norma: consúltanos</li>
+        </ul>
+        <a href="https://wa.me/573116914869?text=Hola%2C%20quiero%20la%20licencia%20permanente%20de%20Fix202" class="mt-6 inline-block rounded-md bg-wa px-5 py-2.5 font-bold text-white hover:brightness-95">Pedir licencia permanente</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seguridad -->
+  <section id="seguridad" class="border-y border-rule bg-white">
+    <div class="mx-auto max-w-5xl px-5 py-14">
+      <h2 class="text-3xl font-extrabold tracking-tight">Seguridad y datos de pacientes</h2>
+      <p class="mt-3 max-w-2xl leading-relaxed text-ink/80">Los archivos de este reporte contienen información de salud. Por eso [EDITA SEGÚN TU PROGRAMA: el programa procesa el archivo en tu propio computador y no lo envía a ningún servidor]. Solo se consulta la licencia para validar que esté vigente.</p>
+      <p class="mt-3 max-w-2xl leading-relaxed text-ink/80">Si tu institución necesita un contrato de tratamiento de datos o el hash SHA-256 del instalador, escríbenos y te lo enviamos.</p>
+    </div>
+  </section>
+
+  <!-- Preguntas -->
+  <section id="preguntas" class="mx-auto max-w-3xl px-5 py-14">
+    <h2 class="text-3xl font-extrabold tracking-tight">Preguntas frecuentes</h2>
+    <div class="mt-6 divide-y divide-rule border-y border-rule">
+      <details class="py-4"><summary class="font-bold">¿En qué computadores funciona?</summary><p class="mt-2 leading-relaxed text-ink/80">En Windows. [EDITA: versiones compatibles].</p></details>
+      <details class="py-4"><summary class="font-bold">¿Cómo recibo mi licencia?</summary><p class="mt-2 leading-relaxed text-ink/80">Escríbenos por WhatsApp, haces el pago por transferencia o enlace de pago y te enviamos la clave. Si tu institución la requiere, entregamos factura.</p></details>
+      <details class="py-4"><summary class="font-bold">¿Puedo probarlo antes de pagar?</summary><p class="mt-2 leading-relaxed text-ink/80">Sí. Pide una clave de prueba por WhatsApp y revisa un archivo real tuyo.</p></details>
+      <details class="py-4"><summary class="font-bold">¿Qué pasa si la norma cambia?</summary><p class="mt-2 leading-relaxed text-ink/80">Actualizamos el programa. Las licencias anuales vigentes reciben la actualización sin costo adicional. Para la licencia permanente, escríbenos y te contamos las opciones.</p></details>
+      <details class="py-4"><summary class="font-bold">¿Cómo renuevo la licencia?</summary><p class="mt-2 leading-relaxed text-ink/80">Nos escribes antes de que venza y te enviamos la nueva clave. No necesitas reinstalar.</p></details>
+    </div>
+  </section>
+
+  <!-- Cierre -->
+  <section class="bg-ink text-white">
+    <div class="mx-auto max-w-5xl px-5 py-14 text-center">
+      <h2 class="text-3xl font-extrabold tracking-tight">Envíanos un archivo y te mostramos qué errores tiene</h2>
+      <p class="mx-auto mt-3 max-w-xl text-white/80">Respondemos por WhatsApp en horario laboral.</p>
+      <a href="https://wa.me/573116914869?text=Hola%2C%20quiero%20revisar%20un%20archivo%20con%20Fix202" class="mt-6 inline-block rounded-md bg-wa px-7 py-3 font-bold text-white hover:brightness-95">Escribir por WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="px-5 py-8 text-center text-sm text-ink/70">
+  <p>Fix202 · <a class="underline" href="mailto:CORREO@DOMINIO">CORREO@DOMINIO</a></p>
+  <p class="mt-2">Herramienta independiente, sin vinculación con el Ministerio de Salud y Protección Social.</p>
+</footer>
+
+<a href="https://wa.me/573116914869?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Fix202" aria-label="Escribir por WhatsApp" class="fixed bottom-5 right-5 z-10 flex items-center gap-2 rounded-full bg-wa px-5 py-3 font-bold text-white shadow-lg hover:brightness-95">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24s-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>
+  <span class="hidden sm:inline">WhatsApp</span>
+</a>
+
+</body>
+</html>
