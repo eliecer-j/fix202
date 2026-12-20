@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Corrige los errores del reporte de la Resolución 4505 y 202 de 2021 | Fix202</title>
+<link rel="canonical" href="https://fix202.lat/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
@@ -30,15 +31,6 @@ tailwind.config = { theme: { extend: {
 </head>
 <body class="bg-paper text-ink font-sans antialiased">
 
-<!--
-  ANTES DE PUBLICAR, reemplaza:
-  Fix202  -> el nombre de tu programa
-  573116914869     -> tu número de WhatsApp con indicativo de país, sin + ni espacios
-  USUARIO/REPO     -> tu usuario y repositorio de GitHub (para el enlace de descarga)
-  $000.000         -> tus precios reales
-  CORREO@DOMINIO   -> tu correo de contacto
--->
-
 <header class="border-b border-rule bg-white">
   <div class="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
     <a href="#" class="flex items-center gap-2 text-lg font-extrabold tracking-tight">
@@ -49,6 +41,7 @@ tailwind.config = { theme: { extend: {
       <a href="#como-funciona" class="hover:underline">Cómo funciona</a>
       <a href="#precios" class="hover:underline">Precios</a>
       <a href="#seguridad" class="hover:underline">Seguridad</a>
+      <a href="#guias" class="hover:underline">Guías</a>
       <a href="#preguntas" class="hover:underline">Preguntas</a>
     </nav>
     <a href="https://wa.me/573116914869?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Fix202" class="rounded-md bg-wa px-4 py-2 text-sm font-bold text-white hover:brightness-95">Escribir por WhatsApp</a>
@@ -117,7 +110,7 @@ tailwind.config = { theme: { extend: {
     <div class="mt-8 grid gap-5 sm:grid-cols-2">
       <div class="rounded-lg border border-rule bg-white p-6">
         <h3 class="text-xl font-bold">Semestre</h3>
-        <p class="mt-3 text-3xl font-extrabold">$450.000 <span class="text-base font-medium text-ink/70">COP / año</span></p>
+        <p class="mt-3 text-3xl font-extrabold">$450.000 <span class="text-base font-medium text-ink/70">COP / semestre</span></p>
         <ul class="mt-4 space-y-2 text-ink/80">
           <li>Detección y corrección de errores</li>
           <li>Actualizaciones por cambios de norma incluidas</li>
@@ -142,9 +135,20 @@ tailwind.config = { theme: { extend: {
   <section id="seguridad" class="border-y border-rule bg-white">
     <div class="mx-auto max-w-5xl px-5 py-14">
       <h2 class="text-3xl font-extrabold tracking-tight">Seguridad y datos de pacientes</h2>
-      <p class="mt-3 max-w-2xl leading-relaxed text-ink/80">Los archivos de este reporte contienen información de salud. Por eso el programa procesa el archivo en tu propio computador y no lo envía a ningún servidor]. Solo se consulta la licencia para validar que esté vigente.</p>
+      <p class="mt-3 max-w-2xl leading-relaxed text-ink/80">Los archivos de este reporte contienen información de salud. Por eso el programa procesa el archivo en tu propio computador y no lo envía a ningún servidor. Solo se consulta la licencia para validar que esté vigente.</p>
       <p class="mt-3 max-w-2xl leading-relaxed text-ink/80">Si tu institución necesita un contrato de tratamiento de datos o el hash SHA-256 del instalador, escríbenos y te lo enviamos.</p>
     </div>
+  </section>
+
+  <section id="guias" class="mx-auto max-w-5xl px-5 py-14">
+    <h2 class="text-3xl font-extrabold tracking-tight">Guías</h2>
+    <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+      <li><a class="block rounded-lg border border-rule bg-white p-4 font-bold hover:border-ink" href="errores-comunes-archivo-plano-4505.html">Errores comunes que rechazan el archivo plano de la Resolución 4505</a></li>
+      <li><a class="block rounded-lg border border-rule bg-white p-4 font-bold hover:border-ink" href="resolucion-4505-y-202-de-2021-que-es.html">Resolución 4505 de 2012 y Resolución 202 de 2021: qué son</a></li>
+      <li><a class="block rounded-lg border border-rule bg-white p-4 font-bold hover:border-ink" href="como-corregir-archivo-plano-rechazado.html">Cómo corregir un archivo plano rechazado, paso a paso</a></li>
+      <li><a class="block rounded-lg border border-rule bg-white p-4 font-bold hover:border-ink" href="lista-de-chequeo-antes-de-reportar.html">Lista de chequeo antes de enviar el reporte</a></li>
+      <li><a class="block rounded-lg border border-rule bg-white p-4 font-bold hover:border-ink" href="corregir-a-mano-o-con-fix202.html">Corregir el archivo a mano o con Fix202: ¿qué conviene?</a></li>
+    </ul>
   </section>
 
   <!-- Preguntas -->
@@ -170,7 +174,7 @@ tailwind.config = { theme: { extend: {
 </main>
 
 <footer class="px-5 py-8 text-center text-sm text-ink/70">
-  <p>Fix202 · <a class="underline" href="mailto:CORREO@DOMINIO">eliecerjp47@gmail.com</a></p>
+  <p>Fix202 · <a class="underline" href="mailto:eliecerjp47@gmail.com">eliecerjp47@gmail.com</a></p>
   <p class="mt-2">Herramienta independiente, sin vinculación con el Ministerio de Salud y Protección Social.</p>
 </footer>
 
